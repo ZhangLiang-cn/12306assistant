@@ -10,6 +10,8 @@
 
 [下载完整版 ZIP](https://github.com/ZhangLiang-cn/12306assistant/raw/refs/heads/main/downloads/RailMate-4.3.2.zip) · 免费 · 无需编译 · 解压后安装
 
+[**查看操作手册（PDF）**](docs/RailMate-4.3.2-Windows-Guide.pdf) · [下载 PDF](https://github.com/ZhangLiang-cn/12306assistant/raw/refs/heads/main/docs/RailMate-4.3.2-Windows-Guide.pdf) · Windows · v4.3.2
+
 ![Version](https://img.shields.io/badge/版本-v4.3.2-245f8e)
 ![Extension](https://img.shields.io/badge/Extension-Manifest%20V3-327a98)
 ![Payment](https://img.shields.io/badge/Payment-手动付款-4f7469)
@@ -42,6 +44,8 @@ RailMate 是 **AIBOTCN 独立开发**的浏览器扩展，不是铁路 12306 官
 | [<img src="docs/screenshots/workspace-light.webp" alt="浅色工作台：车次查询、监控设置、席别与提醒" width="100%">](docs/screenshots/workspace-light.webp) | [<img src="docs/screenshots/workspace-dark.webp" alt="深色工作台：车次查询、监控设置、席别与提醒" width="100%">](docs/screenshots/workspace-dark.webp) |
 
 ## 快速上手
+
+第一次用？[Windows 操作手册（5 页）](docs/RailMate-4.3.2-Windows-Guide.pdf)包含解压安装、官网登录、车次与席别选择、余票监控、手动付款，以及常见问题和更新卸载。
 
 1. 点击上方 **一键下载完整版**，或[直接下载 RailMate 4.3.2 ZIP](https://github.com/ZhangLiang-cn/12306assistant/raw/refs/heads/main/downloads/RailMate-4.3.2.zip)，下载后选择「全部解压」。
 2. 在 Ego Lite、Chrome 或其他支持 Manifest V3 的 Chromium 浏览器打开扩展管理页（Chrome / Ego Lite：`chrome://extensions/`；Edge：`edge://extensions/`）。

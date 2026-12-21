@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "12306抢票助手",
+  "version": "4.3.2",
+  "description": "车次分页、余票监控与支付提醒。独立开发，非铁路官方产品。联系 lightzhangpro@gmail.com",
+  "permissions": [
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://www.12306.cn/*",
+    "https://kyfw.12306.cn/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_title": "12306抢票助手",
+    "default_icon": {
+      "16": "icon16.png",
+      "19": "icon19.png",
+      "24": "icon24.png",
+      "32": "icon32.png",
+      "38": "icon38.png",
+      "48": "icon48.png",
+      "64": "icon64.png",
+      "128": "icon128.png",
+      "256": "icon256.png"
+    }
+  },
+  "author": "AIBOTCN",
+  "icons": {
+    "16": "icon16.png",
+    "19": "icon19.png",
+    "24": "icon24.png",
+    "32": "icon32.png",
+    "38": "icon38.png",
+    "48": "icon48.png",
+    "64": "icon64.png",
+    "128": "icon128.png",
+    "256": "icon256.png"
+  }
+}

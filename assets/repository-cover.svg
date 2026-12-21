@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="390" viewBox="0 0 1440 390" role="img" aria-labelledby="title">
+ <title id="title">RailMate · AIBOTCN</title>
+ <defs><linearGradient id="a" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f0f6fa"/><stop offset="1" stop-color="#dbe9f4"/></linearGradient><linearGradient id="b" x2="1" y2="1"><stop stop-color="#2476bc"/><stop offset="1" stop-color="#17415c"/></linearGradient></defs>
+ <rect width="1440" height="390" rx="28" fill="url(#a)"/>
+ <circle cx="1143" cy="181" r="139" fill="#cbdff0"/>
+ <g stroke="#b0cbdc" fill="none"><path d="M900 320h414M885 337h454M872 355h481"/><circle cx="1143" cy="181" r="160"/></g>
+ <g fill="none" stroke="#234f72" stroke-width="2"><path d="M80 64h42M80 64v22M1335 325h25v-22"/></g>
+ <g transform="translate(1012 92)">
+  <path d="M98 0c47 0 72 30 78 74l8 52c5 34-20 65-56 65H70c-37 0-62-31-57-65l8-52C27 30 52 0 98 0Z" fill="url(#b)"/>
+  <path d="M49 61c11-23 30-36 49-36s38 13 49 36l7 25c-29 13-82 13-111 0Z" fill="#e9f5ff"/>
+  <path d="M39 119h117" stroke="#b6d4e7" stroke-width="2"/>
+  <circle cx="53" cy="147" r="11" fill="#e9f5ff"/><circle cx="143" cy="147" r="11" fill="#e9f5ff"/>
+  <path d="m59 193-18 22m98-22 18 22M56 205h84" stroke="#234f72" stroke-width="6" stroke-linecap="round"/>
+ </g>
+ <g font-family="Segoe UI, sans-serif">
+  <text x="125" y="113" fill="#305f82" font-size="21" font-weight="700" letter-spacing="5">AIBOTCN / BROWSER TOOLS</text>
+  <text x="117" y="228" fill="#132b41" font-size="106" font-weight="750" letter-spacing="-5">RailMate</text>
+  <text x="126" y="282" fill="#305f82" font-size="27" letter-spacing="2">ROUTE · SEAT · AVAILABILITY</text>
+  <text x="127" y="328" fill="#234f72" font-size="18" letter-spacing="2">v4.3.2  /  MANIFEST V3</text>
+ </g>
+</svg>

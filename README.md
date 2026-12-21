@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/repository-cover.svg" width="100%" alt="RailMate · AIBOTCN" />
+<img src="assets/repository-cover.webp" width="100%" alt="RailMate · 12306 抢票助手：查车次、选席别、盯余票" />
 
 # RailMate · 12306 抢票助手
 

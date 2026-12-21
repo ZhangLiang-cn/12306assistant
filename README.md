@@ -6,6 +6,10 @@
 
 **在一个浏览器页面里查车次、选席别、盯余票。**
 
+<a href="https://github.com/ZhangLiang-cn/12306assistant/raw/refs/heads/main/downloads/RailMate-4.3.2.zip"><img src="assets/download-button.svg" width="330" alt="一键下载完整版 RailMate 4.3.2 ZIP" /></a>
+
+[下载完整版 ZIP](https://github.com/ZhangLiang-cn/12306assistant/raw/refs/heads/main/downloads/RailMate-4.3.2.zip) · 免费 · 无需编译 · 解压后安装
+
 ![Version](https://img.shields.io/badge/版本-v4.3.2-245f8e)
 ![Extension](https://img.shields.io/badge/Extension-Manifest%20V3-327a98)
 ![Payment](https://img.shields.io/badge/Payment-手动付款-4f7469)
@@ -39,9 +43,9 @@ RailMate 是 **AIBOTCN 独立开发**的浏览器扩展，不是铁路 12306 官
 
 ## 快速上手
 
-1. 点击仓库的 **Code → Download ZIP** 并解压。
+1. 点击上方 **一键下载完整版**，或[直接下载 RailMate 4.3.2 ZIP](https://github.com/ZhangLiang-cn/12306assistant/raw/refs/heads/main/downloads/RailMate-4.3.2.zip)，下载后选择「全部解压」。
 2. 在 Ego Lite、Chrome 或其他支持 Manifest V3 的 Chromium 浏览器打开扩展管理页（Chrome / Ego Lite：`chrome://extensions/`；Edge：`edge://extensions/`）。
-3. 打开 **开发者模式 → 加载已解压的扩展程序**，选择仓库内的 [`RailMate`](RailMate/) 文件夹，而不是 ZIP 或仓库外层目录。
+3. 打开 **开发者模式 → 加载已解压的扩展程序**，选择仓库内的 [`RailMate`](RailMate/) 文件夹，而不是 ZIP 本身。要选的是打开后能直接看到 `manifest.json` 的文件夹。
 4. 点击扩展图标打开工作台。先在 [铁路 12306 官网](https://www.12306.cn/)登录，再返回助手同步账号。未在商店分发；各浏览器兼容性以安装实测为准。
 
 ```text

@@ -14,6 +14,7 @@
 
 [**查看操作手册（PDF）**](docs/RailMate-4.3.2-Windows-Guide.pdf) · [下载 PDF](https://github.com/ZhangLiang-cn/12306assistant/raw/refs/heads/main/docs/RailMate-4.3.2-Windows-Guide.pdf) · Windows · v4.3.2
 
+![License](https://img.shields.io/badge/License-MIT-blue)
 ![Version](https://img.shields.io/badge/版本-v4.3.2-245f8e)
 ![Extension](https://img.shields.io/badge/Extension-Manifest%20V3-327a98)
 ![Payment](https://img.shields.io/badge/Payment-手动付款-4f7469)
@@ -84,6 +85,10 @@ docs/screenshots/            # 标注离线演示的浅色与深色截图
 
 [文档中心](https://github.com/ZhangLiang-cn/AIBOT-Document-Center) · [AIBOT Agent](https://github.com/ZhangLiang-cn/aibot-agent) · [ACX 平台](https://github.com/ZhangLiang-cn/acx-platform) · [全部项目](https://github.com/ZhangLiang-cn?tab=repositories)
 
+## 参与项目
+
+[贡献指南](CONTRIBUTING.md) · [社区行为准则](CODE_OF_CONDUCT.md) · [安全策略](SECURITY.md) · [无障碍访问](ACCESSIBILITY.md) · [问题反馈](https://github.com/ZhangLiang-cn/12306assistant/issues/new/choose)
+
 ## 联系与版权
 
 | 渠道 | 信息 |
@@ -93,7 +98,7 @@ docs/screenshots/            # 标注离线演示的浅色与深色截图
 | 项目官网 | [AIBOTCN](https://www.aibotcn.com/) |
 | 问题反馈 | [GitHub Issues](https://github.com/ZhangLiang-cn/12306assistant/issues)，附版本和脱敏复现步骤。 |
 
-**© 2026 AIBOTCN / 张亮。** 项目代码由维护者公开提供免费获取。原始附件未附独立许可文件，本次未擅自添加许可；第三方商标、名称及相关素材权利归各自权利人，代码公开不等同于第三方素材再授权。铁路 12306 的名称仅用于说明兼容对象，本项目无官方隶属、合作或背书关系。
+**© 2026 AIBOTCN / 张亮。** 项目原创代码及有权授权的配套文档采用 [MIT License](LICENSE)，免费获取，允许修改与商用，须保留版权及许可声明。第三方商标、名称、素材及数据不因本许可获得额外授权，详见 [第三方权利说明](THIRD_PARTY_NOTICES.md)。铁路 12306 的名称仅用于说明兼容对象，本项目无官方隶属、合作或背书关系。
 
 ---
 

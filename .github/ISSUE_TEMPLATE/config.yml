@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Windows 安装与操作手册
+    url: https://github.com/ZhangLiang-cn/12306assistant/blob/main/docs/RailMate-4.3.2-Windows-Guide.pdf
+    about: 首次安装、登录、查询、常见问题，请先查看操作手册。
+  - name: 安全问题（私下报告）
+    url: https://github.com/ZhangLiang-cn/12306assistant/blob/main/SECURITY.md
+    about: 涉及账号、隐私、安全漏洞的问题请通过安全策略说明的渠道报告。
